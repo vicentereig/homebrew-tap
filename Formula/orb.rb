@@ -1,26 +1,26 @@
 class Orb < Formula
   desc "Orb billing forensics from the terminal"
   homepage "https://github.com/vicentereig/orb"
-  version "0.1.2"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/vicentereig/orb/releases/download/v0.1.2/orb-darwin-arm64.tar.gz"
-      sha256 "24d02f31597cc3fa0b80ffdc2abf88430f0c7098381d4c69ca5294ab9b4f7746"
+      url "https://github.com/vicentereig/orb/releases/download/v0.2.0/orb-darwin-arm64.tar.gz"
+      sha256 "9cc813f7f868fe28b250cef87b3651f3682a00b2ec9c59035b605247c118adcb"
     else
-      url "https://github.com/vicentereig/orb/releases/download/v0.1.2/orb-darwin-amd64.tar.gz"
-      sha256 "3755b16647332f86f17d84ea5f69ee22238d8e0876eefbbbd06a56f50cc5062c"
+      url "https://github.com/vicentereig/orb/releases/download/v0.2.0/orb-darwin-amd64.tar.gz"
+      sha256 "aa46abc402b0b4d31caa9455037d6e64242f72c2fe7c5dc82e063fbc427c528e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/vicentereig/orb/releases/download/v0.1.2/orb-linux-arm64.tar.gz"
-      sha256 "febc0ce6b61294d331007a0c65b226f43145d0db45253d5a07d5d7b09a9b1424"
+      url "https://github.com/vicentereig/orb/releases/download/v0.2.0/orb-linux-arm64.tar.gz"
+      sha256 "71ccfd9b58413c788cda020b45dc2e15e52c9127341f54c7ef4e408b5eecef86"
     else
-      url "https://github.com/vicentereig/orb/releases/download/v0.1.2/orb-linux-amd64.tar.gz"
-      sha256 "4e65ead20cfcf681f080b52639c72042a2c12d67de21362bcb2198064ad9edbe"
+      url "https://github.com/vicentereig/orb/releases/download/v0.2.0/orb-linux-amd64.tar.gz"
+      sha256 "201d38065619ca551414de72096b8b26a9d4652a54df79fcdd742ed88b1b8324"
     end
   end
 
