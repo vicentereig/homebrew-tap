@@ -27,22 +27,15 @@ class WhatsappCli < Formula
   end
 
   def install
-    if OS.mac?
-      if Hardware::CPU.intel?
-        bin.install "whatsapp-cli-darwin-amd64" => "whatsapp-cli"
-      else
-        bin.install "whatsapp-cli-darwin-arm64" => "whatsapp-cli"
-      end
-    elsif OS.linux?
-      if Hardware::CPU.intel?
-        bin.install "whatsapp-cli-linux-amd64" => "whatsapp-cli"
-      else
-        bin.install "whatsapp-cli-linux-arm64" => "whatsapp-cli"
-      end
-    end
+    os = OS.mac? ? "darwin" : "linux"
+    arch = Hardware::CPU.arm? ? "arm64" : "amd64"
+    bin.install "whatsapp-cli-#{os}-#{arch}" => "whatsapp"
+    bin.install_symlink "whatsapp" => "whatsapp-cli"
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/whatsapp-cli version")
+    output = shell_output("#{bin}/whatsapp version")
+    assert_match version.to_s, output
+    assert_equal output, shell_output("#{bin}/whatsapp-cli version")
   end
 end
