@@ -1,28 +1,28 @@
 class WhatsappCli < Formula
   desc "Command-line interface for WhatsApp using whatsmeow"
   homepage "https://github.com/vicentereig/whatsapp-cli"
-  version "1.3.3"
+  version "1.3.4"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/vicentereig/whatsapp-cli/releases/download/v#{version}/whatsapp-cli-darwin-amd64.tar.gz"
-      sha256 "2e978d3b19085d484f936e0eb11922d1eaa48301dfc43ff5d2462dcc276c9ff3"
+      sha256 "2bc2adf69625a233666c729d69c3fe282552a68fac4664a6f8f6f0d7071da493"
     end
     on_arm do
       url "https://github.com/vicentereig/whatsapp-cli/releases/download/v#{version}/whatsapp-cli-darwin-arm64.tar.gz"
-      sha256 "8f12d20b9fa385ca0fe8e6879ad9a9ca68a87e29411a158aa1ea1c2619f2fb3a"
+      sha256 "62487b9d58cdbd4a07b64daf35f66d0c9f22a9ce4f26a52920e887fe1fcbc98a"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/vicentereig/whatsapp-cli/releases/download/v#{version}/whatsapp-cli-linux-amd64.tar.gz"
-      sha256 "bb0e9fc134cf217b88d00e7ea1f6ac4ba3a288dcf79a52f1419bebae0739ccf6"
+      sha256 "1dd5e54490d849a3d24cbf9050a7c904b4e12c3c1cb2b088c713fbaa2917b748"
     end
     on_arm do
       url "https://github.com/vicentereig/whatsapp-cli/releases/download/v#{version}/whatsapp-cli-linux-arm64.tar.gz"
-      sha256 "12c5d2dd0925e228e4b99c9032464bbeeae95b2f99e946d73f66b679b50ad4b5"
+      sha256 "69e7df372339bcd4939eeced1560ab79c20f3056c9fb4df5a3300ded3f9481c2"
     end
   end
 
