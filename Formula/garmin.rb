@@ -1,28 +1,28 @@
 class Garmin < Formula
   desc "CLI for Garmin Connect API - activities, health metrics, and more"
   homepage "https://github.com/vicentereig/garmin-cli"
-  version "2.4.0"
+  version "2.5.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/vicentereig/garmin-cli/releases/download/v2.4.0/garmin-darwin-amd64.tar.gz"
-      sha256 "b99b2fb09c162c07c5ee9d4fb7802b78292b6676482ea2b7a7b108174d4d0e13"
+      url "https://github.com/vicentereig/garmin-cli/releases/download/v2.5.0/garmin-darwin-amd64.tar.gz"
+      sha256 "e52ba7483b69cda9d3ed4cbfbfcc47d2d6f970fb003b27455c354f74ec7f96bf"
     end
     on_arm do
-      url "https://github.com/vicentereig/garmin-cli/releases/download/v2.4.0/garmin-darwin-arm64.tar.gz"
-      sha256 "5968a4fba91e996120af3699056813fb6b1aa8f21ca10e0a117eab3fe69ca5c3"
+      url "https://github.com/vicentereig/garmin-cli/releases/download/v2.5.0/garmin-darwin-arm64.tar.gz"
+      sha256 "f209499e81c1fe25682fb0489aad6c7b8d4747d359d3ebbd681ffeebc99512d4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/vicentereig/garmin-cli/releases/download/v2.4.0/garmin-linux-amd64.tar.gz"
-      sha256 "06f0414bdf3761fb527cdf9c831841f8350fd63f5443f253a0f29de6c06d8a0b"
+      url "https://github.com/vicentereig/garmin-cli/releases/download/v2.5.0/garmin-linux-amd64.tar.gz"
+      sha256 "b118c08717736ad863b4c1a0580c60e1b020ed3fb4e64cbf7a108ddff3fbffe1"
     end
     on_arm do
-      url "https://github.com/vicentereig/garmin-cli/releases/download/v2.4.0/garmin-linux-arm64.tar.gz"
-      sha256 "e48b09c30c165725aace77d6ad615e6522a2d6f2b83f5083f155f90deabaf14f"
+      url "https://github.com/vicentereig/garmin-cli/releases/download/v2.5.0/garmin-linux-arm64.tar.gz"
+      sha256 "d4bd9aa3638c2918b8928b9c74aeb586e8f0123d389bd0d749a6dd4990ae5753"
     end
   end
 
