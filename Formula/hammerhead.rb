@@ -1,19 +1,19 @@
 class Hammerhead < Formula
   desc "Browse Karoo routes and archive rides from Hammerhead Dashboard"
   homepage "https://github.com/vicentereig/hammerhead-cli"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     on_intel do
-      url "https://github.com/vicentereig/hammerhead-cli/releases/download/v0.1.0/hammerhead-darwin-amd64.tar.gz"
-      sha256 "aabca0c6d1a87e9f7e0587fec5a88c7ca164c354bc2901e394147984ca3d263c"
+      url "https://github.com/vicentereig/hammerhead-cli/releases/download/v0.2.0/hammerhead-darwin-amd64.tar.gz"
+      sha256 "8ab34df85864a7f7a1cb157eb9e21d576d1df22c44dd4d6e74dc11705af5e8f7"
     end
     on_arm do
-      url "https://github.com/vicentereig/hammerhead-cli/releases/download/v0.1.0/hammerhead-darwin-arm64.tar.gz"
-      sha256 "59954af6d56af5669fecc50f15d0e08b266ac69c862b2c71f1e10b20770c8768"
+      url "https://github.com/vicentereig/hammerhead-cli/releases/download/v0.2.0/hammerhead-darwin-arm64.tar.gz"
+      sha256 "667b82ba2764279a992d8712b1b655a3e180d46c315510794f95adfd6e3e7129"
     end
   end
 
